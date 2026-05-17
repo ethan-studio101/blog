@@ -1,0 +1,31 @@
+baseURL: 'https://ethan-studio101.github.io/blog/'
+locale: 'zh-tw'
+title: "Ethan's Studio101" 
+theme: ["PaperMod"]
+
+params:
+  author: "Ethan"
+  ShowReadingTime: true
+  ShowPostNavLinks: true
+  ShowCodeCopyButtons: true
+
+  homeInfoParams:
+    Title: Hi there 👋
+    Content: 還沒想好說什麼，先這樣吧
+
+  socialIcons:  
+    - name: "LinkedIn"
+      url: "https://www.linkedin.com/in/ethanlong0112/"
+    - name: "GitHub"
+      url: "https://github.com/ethan-studio101"
+    - name: "LeetCode"
+      url: "https://leetcode.com/u/s10109056/"
+
+menu:
+  main:
+    - name: "文章"
+      url: "/post/"
+      weight: 1
+    - name: "標籤"
+      url: "/tags/"
+      weight: 2
